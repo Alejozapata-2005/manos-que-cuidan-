@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manos que Cuidan - Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="img/manos que cuidan.png" alt="Logo Manos que Cuidan" height="50">
+            </div>
+            <ul>
+                <li><a href="#" id="nav-home" class="active-link">Inicio</a></li>
+                <li><a href="#" id="nav-admin">Panel Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home-section" class="active">
+            <h1>Panel de Administración</h1>
+            <p>Bienvenido al dashboard de gestión.</p>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Solicitudes Pendientes</h3>
+                    <p class="stat-number" id="pending-requests">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Asistentes por Verificar</h3>
+                    <p class="stat-number" id="pending-assistants">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Asistentes</h3>
+                    <p class="stat-number" id="total-assistants">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="admin-section" class="hidden">
+            <div class="admin-tabs">
+                <button class="tab-button active" id="tab-solicitudes">Solicitudes</button>
+                <button class="tab-button" id="tab-asistentes">Asistentes</button>
+            </div>
+
+            <div id="solicitudes-panel" class="tab-panel active">
+                <div class="filter-controls">
+                    <label for="filtro-solicitud">Filtrar:</label>
+                    <select id="filtro-solicitud">
+                        <option value="all">Todas</option>
+                        <option value="pendiente">Pendientes</option>
+                        <option value="asignado">Asignadas</option>
+                        <option value="completado">Completadas</option>
+                    </select>
+                </div>
+                <div id="solicitudes-list" class="grid-view">
+                    </div>
+            </div>
+
+            <div id="asistentes-panel" class="tab-panel hidden">
+                <div class="filter-controls">
+                    <label for="filtro-asistente">Filtrar:</label>
+                    <select id="filtro-asistente">
+                        <option value="all">Todos</option>
+                        <option value="verificado">Verificados</option>
+                        <option value="pendiente">Pendientes</option>
+                    </select>
+                </div>
+                <div id="asistentes-list" class="grid-view">
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Manos que Cuidan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
